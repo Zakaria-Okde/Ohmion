@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OHMION — Educational Engineering Media</title>
+<meta name="description" content="OHMION is an independent educational engineering media project. Official website, publishing information and legal pages.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://zakaria-okde.github.io/Ohmion/">
+<style>
+  :root {
+    --paper: #F4EFE6;
+    --card: #FBF8F1;
+    --ink: #14213D;
+    --muted: #5C677D;
+    --rule: #D8CFC2;
+    --signal: #E4572E;
+    --signal-ink: #B23A1B;
+    --font-display: Georgia, "Times New Roman", serif;
+    --font-label: Bahnschrift, "Segoe UI", Arial, sans-serif;
+    --font-body: "Segoe UI", system-ui, Arial, sans-serif;
+    --font-mono: Consolas, "Courier New", monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background-color: var(--paper);
+    background-image:
+      linear-gradient(rgba(20, 33, 61, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(20, 33, 61, 0.035) 1px, transparent 1px);
+    background-size: 32px 32px;
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.68;
+  }
+  a { color: var(--signal-ink); text-underline-offset: 0.18em; }
+  a:hover { color: var(--ink); }
+  a:focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; }
+  .skip {
+    position: absolute; left: -9999px; top: 0;
+    padding: 12px 16px; background: var(--ink); color: var(--paper);
+  }
+  .skip:focus { left: 16px; z-index: 10; }
+  .site-header { border-bottom: 1px solid var(--rule); background: rgba(244, 239, 230, 0.94); }
+  .bar {
+    max-width: 1040px; margin: 0 auto; padding: 22px 32px;
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  }
+  .brand { display: flex; align-items: baseline; gap: 12px; letter-spacing: 0.08em; }
+  .brand-mark { font-family: var(--font-display); font-size: 23px; font-weight: 700; letter-spacing: 0.02em; }
+  .brand-sub { font-family: var(--font-mono); font-size: 11px; color: var(--muted); letter-spacing: 0.16em; }
+  nav {
+    display: flex; gap: 8px; font-family: var(--font-label);
+    font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase;
+  }
+  nav a {
+    display: inline-block; padding: 8px 12px; border: 1px solid transparent;
+    color: var(--muted); text-decoration: none;
+  }
+  nav a:hover { border-color: var(--rule); color: var(--ink); }
+  nav a[aria-current="page"] { background: var(--ink); color: var(--paper); }
+  .paper { max-width: 900px; margin: 0 auto; padding: 74px 32px 100px; }
+  .kicker {
+    margin: 0 0 18px; font-family: var(--font-mono);
+    font-size: 12px; letter-spacing: 0.14em; color: var(--signal-ink);
+  }
+  h1 {
+    margin: 0; font-family: var(--font-display);
+    font-size: clamp(44px, 7vw, 72px); font-weight: 700;
+    line-height: 1.02; letter-spacing: -0.03em;
+  }
+  .lede {
+    max-width: 720px; margin: 30px 0 18px; padding: 22px 24px;
+    background: var(--card); border-left: 4px solid var(--signal);
+    font-size: 20px; line-height: 1.6;
+  }
+  .rule { margin-top: 44px; border-top: 1px solid var(--rule); }
+  section { margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--rule); }
+  h2 {
+    margin: 0 0 12px; font-family: var(--font-display);
+    font-size: 30px; line-height: 1.2; letter-spacing: -0.01em;
+  }
+  p { margin: 0 0 16px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 18px; }
+  .card { padding: 20px; background: var(--card); border: 1px solid var(--rule); }
+  .card-label {
+    display: block; margin-bottom: 8px; font-family: var(--font-mono);
+    font-size: 11px; letter-spacing: 0.12em; color: var(--signal-ink);
+  }
+  .card h3 { margin: 0 0 8px; font-family: var(--font-display); font-size: 21px; }
+  .card p { margin: 0; font-size: 15px; line-height: 1.55; }
+  .legal-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+  .legal-links a {
+    display: inline-block; padding: 11px 16px; border: 1px solid var(--rule);
+    background: var(--card); font-family: var(--font-label);
+    font-size: 13px; letter-spacing: 0.05em; text-decoration: none;
+  }
+  .legal-links a:hover { border-color: var(--ink); }
+  .contact {
+    margin-top: 18px; padding: 18px 20px; background: var(--card); border: 1px solid var(--rule);
+  }
+  .contact a { font-family: var(--font-mono); font-size: 14px; overflow-wrap: anywhere; }
+  .site-footer {
+    max-width: 1040px; margin: 0 auto; padding: 26px 32px 42px;
+    border-top: 1px solid var(--rule); display: flex; justify-content: space-between;
+    gap: 20px; color: var(--muted); font-size: 13px;
+  }
+  .site-footer p { margin: 0; }
+  @media (max-width: 760px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    .bar { padding: 18px 20px; flex-wrap: wrap; gap: 12px; }
+    nav { font-size: 12px; }
+    .paper { padding: 48px 20px 72px; }
+    .lede { padding: 18px; font-size: 18px; }
+    h1 { font-size: clamp(40px, 12vw, 54px); }
+    h2 { font-size: 26px; }
+    .site-footer { padding: 22px 20px 34px; flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="bar">
+    <div class="brand" aria-label="OHMION">
+      <span class="brand-mark">OHMION</span>
+      <span class="brand-sub">OFFICIAL</span>
+    </div>
+    <nav aria-label="Site">
+      <a href="./" aria-current="page">Home</a>
+      <a href="terms/">Terms</a>
+      <a href="privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="paper">
+  <p class="kicker">OHMION / EDUCATIONAL ENGINEERING MEDIA</p>
+  <h1>Engineering,<br>made visible.</h1>
+  <p class="lede">OHMION is an independent educational engineering media project. This is the official web presence for OHMION's content, publishing tools and legal pages.</p>
+
+  <section>
+    <h2>What OHMION publishes</h2>
+    <p>Short, visual explanations of electrical engineering, electronics and the physical ideas behind everyday machines — from rotating fields and RMS voltage to the details that are usually left out of a textbook diagram.</p>
+    <p>The content is educational. It is not professional engineering, safety or installation advice.</p>
+  </section>
+
+  <section>
+    <h2>How publishing works</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="card-label">01 / ORIGINAL</span>
+        <h3>OHMION media</h3>
+        <p>OHMION produces and owns its original educational videos, graphics and text.</p>
+      </div>
+      <div class="card">
+        <span class="card-label">02 / OFFICIAL APIS</span>
+        <h3>Platform tools</h3>
+        <p>Instagram and YouTube publishing use their official APIs. TikTok's official Content Posting API is being configured for OHMION's own inbox.</p>
+      </div>
+      <div class="card">
+        <span class="card-label">03 / HUMAN REVIEW</span>
+        <h3>Approved posts</h3>
+        <p>Videos are reviewed before publishing. TikTok drafts are completed manually inside TikTok.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Legal</h2>
+    <p>Read the policies that apply to this website and OHMION's publishing activities.</p>
+    <div class="legal-links">
+      <a href="terms/">Terms of Service</a>
+      <a href="privacy/">Privacy Policy</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Questions about OHMION or these pages can be sent through the public issue tracker.</p>
+    <div class="contact"><a href="https://github.com/zakaria-okdeh/Myportfolio/issues" target="_blank" rel="noopener noreferrer">github.com/zakaria-okdeh/Myportfolio/issues</a></div>
+    <p>GitHub Issues are public. Do not post private or sensitive information.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>OHMION — independent educational engineering media.</p>
+  <p>Official website · December 3, 2026</p>
+</footer>
+</body>
+</html>
