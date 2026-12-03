@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service — OHMION</title>
+<meta name="description" content="OHMION Terms of Service for its educational engineering pages and content.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://zakaria-okde.github.io/Ohmion/terms/">
+<style>
+  :root {
+    --paper: #F4EFE6;
+    --card: #FBF8F1;
+    --ink: #14213D;
+    --muted: #5C677D;
+    --rule: #D8CFC2;
+    --signal: #E4572E;
+    --signal-ink: #B23A1B;
+    --current-ink: #1F6F66;
+    --font-display: Georgia, "Times New Roman", serif;
+    --font-label: Bahnschrift, "Segoe UI", Arial, sans-serif;
+    --font-body: "Segoe UI", system-ui, Arial, sans-serif;
+    --font-mono: Consolas, "Courier New", monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background-color: var(--paper);
+    background-image:
+      linear-gradient(rgba(20, 33, 61, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(20, 33, 61, 0.035) 1px, transparent 1px);
+    background-size: 32px 32px;
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.68;
+  }
+  a { color: var(--signal-ink); text-underline-offset: 0.18em; }
+  a:hover { color: var(--ink); }
+  a:focus-visible {
+    outline: 3px solid var(--signal);
+    outline-offset: 3px;
+  }
+  .skip {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    padding: 12px 16px;
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .skip:focus { left: 16px; z-index: 10; }
+  .site-header {
+    border-bottom: 1px solid var(--rule);
+    background: rgba(244, 239, 230, 0.94);
+  }
+  .bar {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 22px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .brand {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    letter-spacing: 0.08em;
+  }
+  .brand-mark {
+    font-family: var(--font-display);
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  .brand-sub {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 0.16em;
+  }
+  nav {
+    display: flex;
+    gap: 8px;
+    font-family: var(--font-label);
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  nav a {
+    display: inline-block;
+    padding: 8px 12px;
+    border: 1px solid transparent;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  nav a:hover { border-color: var(--rule); color: var(--ink); }
+  nav a[aria-current="page"] {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .paper {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 74px 32px 100px;
+  }
+  .kicker {
+    margin: 0 0 18px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    color: var(--signal-ink);
+  }
+  h1 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(42px, 7vw, 66px);
+    font-weight: 700;
+    line-height: 1.02;
+    letter-spacing: -0.025em;
+  }
+  .updated {
+    margin: 18px 0 0;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .lede {
+    max-width: 720px;
+    margin: 30px 0 18px;
+    padding: 22px 24px;
+    background: var(--card);
+    border-left: 4px solid var(--signal);
+    font-size: 19px;
+    line-height: 1.6;
+  }
+  section {
+    margin-top: 40px;
+    padding-top: 28px;
+    border-top: 1px solid var(--rule);
+  }
+  h2 {
+    margin: 0 0 12px;
+    font-family: var(--font-display);
+    font-size: 28px;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+  p { margin: 0 0 16px; }
+  ul { margin: 0 0 18px; padding-left: 24px; }
+  li { margin: 0 0 10px; padding-left: 4px; }
+  .contact {
+    margin-top: 18px;
+    padding: 18px 20px;
+    background: var(--card);
+    border: 1px solid var(--rule);
+  }
+  .contact a { font-family: var(--font-mono); font-size: 14px; overflow-wrap: anywhere; }
+  .site-footer {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 26px 32px 42px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .site-footer p { margin: 0; }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    .bar { padding: 18px 20px; flex-wrap: wrap; gap: 12px; }
+    nav { font-size: 12px; }
+    .paper { padding: 48px 20px 72px; }
+    .lede { padding: 18px; font-size: 18px; }
+    h1 { font-size: clamp(38px, 12vw, 50px); }
+    h2 { font-size: 24px; }
+    .site-footer { padding: 22px 20px 34px; flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="bar">
+    <div class="brand" aria-label="OHMION Legal">
+      <span class="brand-mark">OHMION</span>
+      <span class="brand-sub">LEGAL</span>
+    </div>
+    <nav aria-label="Legal pages">
+      <a href="./" aria-current="page">Terms</a>
+      <a href="../privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="paper">
+  <p class="kicker">OHMION / LEGAL / 01</p>
+  <h1>Terms of Service</h1>
+  <p class="updated">Last updated: December 3, 2026</p>
+  <p class="lede">These Terms govern your access to the OHMION legal pages and to OHMION educational content made available on third-party platforms. OHMION is an independent educational engineering media project.</p>
+
+  <section>
+    <h2>1. Educational content only</h2>
+    <p>OHMION creates educational content about electrical engineering, electronics and related technical subjects. The content is provided for general information and education.</p>
+    <p>It is not professional engineering, safety, legal, financial or other advice, and it is not a substitute for a qualified professional's review of a real installation, product, design or situation. You are responsible for verifying information and for complying with applicable codes, standards and safety requirements before relying on it.</p>
+  </section>
+
+  <section>
+    <h2>2. Educational reuse</h2>
+    <p>You may:</p>
+    <ul>
+      <li>view OHMION pages and content, and share links to them;</li>
+      <li>quote short excerpts with clear attribution to OHMION and, where practical, a link to the source;</li>
+      <li>show OHMION videos in non-commercial classroom presentations; and</li>
+      <li>include limited excerpts in non-commercial classroom handouts or access-controlled educational materials.</li>
+    </ul>
+    <p>These classroom and educational uses are permitted only when they are not sold, licensed, monetised or used to promote a paid product or service; OHMION is clearly credited; copyright and other notices remain intact; and the use does not suggest that OHMION endorses you, your institution, a product or a service.</p>
+    <p>You may not:</p>
+    <ul>
+      <li>sell, license, monetise or include OHMION content in paid courses, paid training, memberships, advertising or commercial educational products without prior written permission;</li>
+      <li>republish substantial portions of OHMION videos, graphics or text as standalone content, or upload full OHMION videos to another public platform;</li>
+      <li>remove or alter copyright, attribution or other notices;</li>
+      <li>scrape, bulk-download or use automated systems to extract content; or</li>
+      <li>use OHMION content in a way that is unlawful, infringing, misleading or harmful.</li>
+    </ul>
+    <p>For uses beyond these permissions, ask through the public contact channel. Permission is not granted unless OHMION explicitly confirms it.</p>
+  </section>
+
+  <section>
+    <h2>3. Intellectual property and third-party assets</h2>
+    <p>OHMION owns its original text, videos, graphics, visual identity and marks, unless a page states otherwise. These Terms do not transfer ownership of that material to you.</p>
+    <p>OHMION content may incorporate third-party assets such as footage, images, fonts, music or sounds used under a licence, with permission, because they are in the public domain, or under an applicable legal exception. Those third-party assets remain the property of their respective owners. Their licences or terms may impose additional conditions, and nothing in these Terms grants you rights to third-party material that OHMION itself does not hold.</p>
+    <p>No trademark registration, company registration or other official registration is claimed by these pages, and no business address is stated.</p>
+  </section>
+
+  <section>
+    <h2>4. Third-party platforms</h2>
+    <p>OHMION content may be available on platforms such as Instagram, YouTube and TikTok. Those platforms are independent services with their own terms, privacy policies and moderation rules. Your use of a platform is governed by that platform's terms. OHMION does not control and is not responsible for third-party platforms, links or content.</p>
+  </section>
+
+  <section>
+    <h2>5. Official API integrations</h2>
+    <p>OHMION may use official platform APIs to manage its own accounts and publish its own approved content.</p>
+    <ul>
+      <li><strong>TikTok:</strong> OHMION may use TikTok's official Content Posting API to upload approved videos to OHMION's own TikTok inbox. A person then completes the final review and publication manually inside TikTok.</li>
+      <li><strong>YouTube:</strong> OHMION may use YouTube's official Data API to upload approved videos to OHMION's own YouTube channel.</li>
+      <li><strong>Instagram:</strong> OHMION may use Meta's official API to publish approved videos to OHMION's own Instagram professional account.</li>
+    </ul>
+    <p>These integrations are used only for OHMION's own accounts and publishing operations. OHMION does not use them to access or collect viewer information, and does not operate a public service that posts on behalf of other people.</p>
+  </section>
+
+  <section>
+    <h2>6. No warranties</h2>
+    <p>To the maximum extent permitted by law, the pages and content are provided "as is" and "as available", without warranties of accuracy, completeness, fitness for a particular purpose, non-infringement or uninterrupted availability.</p>
+  </section>
+
+  <section>
+    <h2>7. Limitation of liability</h2>
+    <p>To the maximum extent permitted by law, OHMION will not be liable for indirect, incidental, special, consequential or punitive damages, or for loss arising from reliance on the content, use of a third-party platform or inability to access the pages.</p>
+    <p>Nothing in these Terms excludes liability that cannot lawfully be excluded, or limits rights that applicable consumer law does not allow to be limited.</p>
+  </section>
+
+  <section>
+    <h2>8. Changes to these Terms</h2>
+    <p>OHMION may revise these Terms from time to time. A revised version will be posted on this page with a new "Last updated" date. Revisions apply prospectively from the date they are posted, except where applicable law requires a different effective date.</p>
+    <p>Where applicable law requires notice, consent or another specific step before changes take effect, OHMION will follow that requirement. Continued use of the pages after a revision may be treated as acceptance only where applicable law permits it; nothing in these Terms is intended to establish acceptance automatically in every jurisdiction.</p>
+    <p>If you do not agree with a revised version, you should stop using the pages.</p>
+  </section>
+
+  <section>
+    <h2>9. General</h2>
+    <p>If any provision of these Terms is found unenforceable, the remaining provisions continue in effect. A failure to enforce a provision is not a waiver. These Terms do not create a partnership, agency or employment relationship.</p>
+  </section>
+
+  <section>
+    <h2>10. Contact</h2>
+    <p>The only contact channel currently published for these pages is the public issue tracker:</p>
+    <div class="contact"><a href="https://github.com/zakaria-okdeh/Myportfolio/issues" target="_blank" rel="noopener noreferrer">github.com/zakaria-okdeh/Myportfolio/issues</a></div>
+    <p>GitHub Issues are public. OHMION does not currently publish a private contact address or private contact channel. Do not post private, sensitive, financial, account or personal information in a public issue.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>OHMION — independent educational engineering media.</p>
+  <p>Terms of Service · December 3, 2026</p>
+</footer>
+</body>
+</html>

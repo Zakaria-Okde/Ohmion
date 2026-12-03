@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — OHMION</title>
+<meta name="description" content="OHMION Privacy Policy covering its legal pages and publishing operations.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://zakaria-okde.github.io/Ohmion/privacy/">
+<style>
+  :root {
+    --paper: #F4EFE6;
+    --card: #FBF8F1;
+    --ink: #14213D;
+    --muted: #5C677D;
+    --rule: #D8CFC2;
+    --signal: #E4572E;
+    --signal-ink: #B23A1B;
+    --current-ink: #1F6F66;
+    --font-display: Georgia, "Times New Roman", serif;
+    --font-label: Bahnschrift, "Segoe UI", Arial, sans-serif;
+    --font-body: "Segoe UI", system-ui, Arial, sans-serif;
+    --font-mono: Consolas, "Courier New", monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background-color: var(--paper);
+    background-image:
+      linear-gradient(rgba(20, 33, 61, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(20, 33, 61, 0.035) 1px, transparent 1px);
+    background-size: 32px 32px;
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.68;
+  }
+  a { color: var(--signal-ink); text-underline-offset: 0.18em; }
+  a:hover { color: var(--ink); }
+  a:focus-visible {
+    outline: 3px solid var(--signal);
+    outline-offset: 3px;
+  }
+  .skip {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    padding: 12px 16px;
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .skip:focus { left: 16px; z-index: 10; }
+  .site-header {
+    border-bottom: 1px solid var(--rule);
+    background: rgba(244, 239, 230, 0.94);
+  }
+  .bar {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 22px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .brand {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    letter-spacing: 0.08em;
+  }
+  .brand-mark {
+    font-family: var(--font-display);
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  .brand-sub {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 0.16em;
+  }
+  nav {
+    display: flex;
+    gap: 8px;
+    font-family: var(--font-label);
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  nav a {
+    display: inline-block;
+    padding: 8px 12px;
+    border: 1px solid transparent;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  nav a:hover { border-color: var(--rule); color: var(--ink); }
+  nav a[aria-current="page"] {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .paper {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 74px 32px 100px;
+  }
+  .kicker {
+    margin: 0 0 18px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    color: var(--signal-ink);
+  }
+  h1 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(42px, 7vw, 66px);
+    font-weight: 700;
+    line-height: 1.02;
+    letter-spacing: -0.025em;
+  }
+  .updated {
+    margin: 18px 0 0;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .lede {
+    max-width: 720px;
+    margin: 30px 0 18px;
+    padding: 22px 24px;
+    background: var(--card);
+    border-left: 4px solid var(--signal);
+    font-size: 19px;
+    line-height: 1.6;
+  }
+  section {
+    margin-top: 40px;
+    padding-top: 28px;
+    border-top: 1px solid var(--rule);
+  }
+  h2 {
+    margin: 0 0 12px;
+    font-family: var(--font-display);
+    font-size: 28px;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+  p { margin: 0 0 16px; }
+  ul { margin: 0 0 18px; padding-left: 24px; }
+  li { margin: 0 0 10px; padding-left: 4px; }
+  .contact {
+    margin-top: 18px;
+    padding: 18px 20px;
+    background: var(--card);
+    border: 1px solid var(--rule);
+  }
+  .contact a { font-family: var(--font-mono); font-size: 14px; overflow-wrap: anywhere; }
+  .site-footer {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 26px 32px 42px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .site-footer p { margin: 0; }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    .bar { padding: 18px 20px; flex-wrap: wrap; gap: 12px; }
+    nav { font-size: 12px; }
+    .paper { padding: 48px 20px 72px; }
+    .lede { padding: 18px; font-size: 18px; }
+    h1 { font-size: clamp(38px, 12vw, 50px); }
+    h2 { font-size: 24px; }
+    .site-footer { padding: 22px 20px 34px; flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="bar">
+    <div class="brand" aria-label="OHMION Legal">
+      <span class="brand-mark">OHMION</span>
+      <span class="brand-sub">LEGAL</span>
+    </div>
+    <nav aria-label="Legal pages">
+      <a href="../terms/">Terms</a>
+      <a href="./" aria-current="page">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="paper">
+  <p class="kicker">OHMION / LEGAL / 02</p>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: December 3, 2026</p>
+  <p class="lede">This Privacy Policy explains how OHMION handles information in connection with these legal pages and OHMION's educational publishing activities. OHMION is an independent educational engineering media project.</p>
+
+  <section>
+    <h2>1. Information directly collected by these pages</h2>
+    <p>The OHMION legal pages do not directly collect visitor information and do not intentionally set cookies. They are static pages with no account system, contact form, newsletter, advertising, analytics, tracking pixels or advertising identifiers, and they use no client-side JavaScript.</p>
+    <p>This is separate from GitHub's hosting operations. GitHub Pages may process technical request data and may use cookies or similar technologies under GitHub's own policies. That processing is carried out by GitHub as the hosting provider, not directly by OHMION through these pages.</p>
+  </section>
+
+  <section>
+    <h2>2. Hosting and technical logs</h2>
+    <p>These pages are hosted by GitHub Pages, a service of GitHub, Inc. GitHub may process technical information such as IP address, requested URL, browser or user-agent information and request timestamps in its server logs, and may set or use cookies or similar technologies under its own policies.</p>
+    <p>OHMION does not control or receive those server logs through these pages. GitHub's own privacy statement applies to GitHub's processing:</p>
+    <div class="contact"><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub General Privacy Statement</a></div>
+  </section>
+
+  <section>
+    <h2>3. Information you choose to provide</h2>
+    <p>If you contact OHMION through GitHub Issues, the information you submit is handled by GitHub and is publicly visible according to GitHub's settings. GitHub Issues are public and are not suitable for private or sensitive information.</p>
+    <p>If you contact OHMION through a social platform, that platform processes the message and OHMION may see and retain the content you send, according to the platform's controls and policies.</p>
+    <p>OHMION does not currently publish a private contact address or private contact channel. Do not submit private, sensitive, financial, account or personal information through a public issue.</p>
+  </section>
+
+  <section>
+    <h2>4. OHMION publishing accounts and records</h2>
+    <p>OHMION currently maintains configured publishing integrations for its own Instagram and YouTube accounts. OHMION also plans to use TikTok's official Content Posting API for its own account, subject to developer-app configuration and testing. These records relate only to OHMION's own accounts and content; they are not records about visitors or viewers.</p>
+    <p>To operate those integrations:</p>
+    <ul>
+      <li>OAuth credentials and tokens for configured integrations are stored in Windows Credential Manager on the operator's device, not in these public pages. TikTok credentials will be stored in the same way only after its integration is configured and authorized.</li>
+      <li>Publishing records may contain media identifiers, post or container IDs, public URLs, timestamps, content hashes, captions and status information.</li>
+      <li>These records support publishing, audit, security and troubleshooting. They are not used to profile visitors or viewers.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>5. TikTok integration</h2>
+    <p>OHMION may use TikTok's official Content Posting API to upload approved videos to OHMION's own TikTok account inbox. A person then opens TikTok, reviews the draft, adds the caption and completes the post manually.</p>
+    <p>OHMION does not use the TikTok API to collect viewer data or to post to other people's accounts. TikTok processes account, video and usage data under TikTok's own privacy policy:</p>
+    <div class="contact"><a href="https://www.tiktok.com/legal/page/global/privacy-policy/en" target="_blank" rel="noopener noreferrer">TikTok Privacy Policy</a></div>
+  </section>
+
+  <section>
+    <h2>6. Other third-party platforms</h2>
+    <p>OHMION content may also be published through official Instagram and YouTube APIs or viewed on those platforms. Meta and Google process data under their own policies. Links to third-party sites are provided for convenience; OHMION does not control those sites.</p>
+  </section>
+
+  <section>
+    <h2>7. How information is used</h2>
+    <p>OHMION uses information only as needed to:</p>
+    <ul>
+      <li>operate and publish OHMION content;</li>
+      <li>respond to legitimate questions or requests;</li>
+      <li>maintain security and prevent abuse; and</li>
+      <li>comply with legal obligations.</li>
+    </ul>
+    <p>OHMION does not sell personal information, does not use it for targeted advertising, and does not create visitor profiles.</p>
+  </section>
+
+  <section>
+    <h2>8. Sharing</h2>
+    <p>Information may be processed by service providers that host or support OHMION's pages and publishing accounts, including GitHub, Meta, Google and TikTok. Information may also be disclosed when required by law or necessary to protect rights and safety. These providers process information under their own terms and privacy policies.</p>
+  </section>
+
+  <section>
+    <h2>9. Retention</h2>
+    <p>GitHub controls retention of its hosting logs. Public issue content remains available according to GitHub until removed. OHMION keeps local publishing records and credentials only as long as needed for operations, security, audit or legal obligations. OAuth credentials can be revoked through the relevant platform.</p>
+  </section>
+
+  <section>
+    <h2>10. Security</h2>
+    <p>OHMION uses reasonable safeguards, including local credential storage and limited access to publishing accounts. No method of transmission or storage is completely secure, and absolute security cannot be guaranteed.</p>
+  </section>
+
+  <section>
+    <h2>11. International processing</h2>
+    <p>GitHub and the social platforms OHMION uses may process information in countries other than yours. Their privacy policies describe their international data practices.</p>
+  </section>
+
+  <section>
+    <h2>12. Children</h2>
+    <p>OHMION's educational content is not directed to children under 13. OHMION does not knowingly collect personal information from children through these pages. If you believe a child has provided personal information, contact OHMION through the public issue tracker without posting sensitive details.</p>
+  </section>
+
+  <section>
+    <h2>13. Your rights</h2>
+    <p>Depending on where you live, you may have rights to access, correct, delete or object to processing of your personal information. OHMION can act only on information it actually controls.</p>
+    <p>The only contact channel currently published is the public GitHub issue tracker. It is public and is not suitable for private or sensitive information. Because OHMION does not currently publish a private contact address or private contact channel, do not include sensitive information in an issue. You may use the issue tracker to ask what options are available.</p>
+  </section>
+
+  <section>
+    <h2>14. Changes</h2>
+    <p>This Privacy Policy may be updated. The date at the top identifies the current version. Material changes will be reflected on this page.</p>
+  </section>
+
+  <section>
+    <h2>15. Contact</h2>
+    <p>The only contact channel currently published for privacy questions is:</p>
+    <div class="contact"><a href="https://github.com/zakaria-okdeh/Myportfolio/issues" target="_blank" rel="noopener noreferrer">github.com/zakaria-okdeh/Myportfolio/issues</a></div>
+    <p>GitHub Issues are public. OHMION does not currently publish a private contact address or private contact channel. Do not include private or sensitive information in a public issue.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>OHMION — independent educational engineering media.</p>
+  <p>Privacy Policy · December 3, 2026</p>
+</footer>
+</body>
+</html>
